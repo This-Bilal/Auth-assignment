@@ -1,0 +1,23 @@
+[
+  {
+    "id": 487063,
+    "name": "John Sylvester",
+    "email": "john100@gmail.com",
+    "password": "123456",
+    "role": "user"
+  },
+  {
+    "id": 420696,
+    "name": "Mia Noor",
+    "email": "Noor100@gmail.com",
+    "password": "028736",
+    "role": "admin"
+  },
+  {
+    "id": 403602,
+    "name": "Mary jane",
+    "email": "maryjane009@gmail.com",
+    "password": "mary008",
+    "role": "user"
+  }
+]

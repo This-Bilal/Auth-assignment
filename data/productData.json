@@ -1,0 +1,16 @@
+[
+  {
+    "id": 3,
+    "name": "Chivita",
+    "category": "Juice",
+    "price": 1500,
+    "Exp": "20-08-2027"
+  },
+  {
+    "id": 523156,
+    "name": "Lexus-480",
+    "category": "car",
+    "price": "250000",
+    "exp": "10-05-2026"
+  }
+]
